@@ -21,6 +21,7 @@ This is a list of functionality that someone trying to recreate MLTSHP using the
 * [ ] can't edit authenticated user's profile
 * [ ] can't create a shake
 * [ ] can't get conversations list
+* [ ] can't tell if a user is premium or not (to display the "+" icon)
 
 ## Added
 
