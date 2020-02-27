@@ -22,6 +22,7 @@ This is a list of functionality that someone trying to recreate MLTSHP using the
 * [ ] can't create a shake
 * [ ] can't get conversations list
 * [ ] can't tell if a user is premium or not (to display the "+" icon)
+* [ ] can't get a list of shakes you're a member of, only shakes you own
 
 ## Added
 
