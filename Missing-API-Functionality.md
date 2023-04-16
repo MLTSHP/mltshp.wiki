@@ -2,11 +2,14 @@
 
 This is a list of functionality that someone trying to recreate MLTSHP using the API would not able to do.
 
-* [ ] can't authenticate via SSL (#567)
-* [ ] can't un-like a post
-* [ ] can't un-save a post (to be fair, you can't do this on MLTSHP.com either, you have to go to the shake and click the "x" button, and that doesn't work on your user shake, only group shakes)
+* [ ] API requests fail if signature uses SSL ([#567](https://github.com/MLTSHP/mltshp/issues/567))
+* [ ] can't see original poster in user shake ([#589](https://github.com/MLTSHP/mltshp/issues/589))
+* [ ] can't un-like a post ([#592](https://github.com/MLTSHP/mltshp/issues/592))
+* [ ] can't un-save a post ([#593](https://github.com/MLTSHP/mltshp/issues/593))
+    * to be fair, you can't do this on MLTSHP.com either, you have to go to the shake and click the "x" button, and that doesn't work on your user shake, only group shakes.
+* [ ] can't save a file to multiple shakes ([#594](https://github.com/MLTSHP/mltshp/issues/594))
+* [ ] can't display pagination info ([#597](https://github.com/MLTSHP/mltshp/issues/597))
 * [ ] can't see all shakes an image belongs to
-* [ ] can't display pagination info (pagination endpoints don't return any pagination info)
 * [ ] can't share a video
 * [ ] can't get user metadata (total views, saves, likes)
 * [ ] can't get user display name (it's part of the user shake, not the user)
